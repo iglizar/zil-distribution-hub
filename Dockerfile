@@ -24,8 +24,8 @@ RUN grep -rl "AFFiNE" . \
 # Install dependencies
 RUN yarn install --immutable
 
-# Build using AFFiNE CLI
-RUN yarn affine build --deps
+# Build using correct workspace command
+RUN yarn workspace affine build --deps
 
 # Start the app (adjust if AFFiNE has a different start script)
 CMD ["yarn", "start"]
