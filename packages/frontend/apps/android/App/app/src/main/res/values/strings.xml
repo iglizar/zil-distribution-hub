@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Zil Distribution Hub</string>
-    <string name="title_activity_main">Zil Distribution Hub</string>
-    <string name="package_name">app.affine.pro</string>
-    <string name="custom_url_scheme">app.affine.pro</string>
-</resources>
