@@ -19,7 +19,7 @@ RUN if [ -d "./branding" ]; then \
 
 # Replace all occurrences of "AFFiNE" with "Brand"
 RUN grep -rl "AFFiNE" . \
-    | xargs sed -i 's/AFFiNE/Brand/g' || true
+    | xargs sed -i 's/AFFiNE/Zil Distribution Hub/g' || true
 
 # Install dependencies
 RUN yarn install --immutable
