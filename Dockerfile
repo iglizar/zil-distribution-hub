@@ -21,11 +21,11 @@ RUN if [ -d "./branding" ]; then \
 RUN grep -rl "AFFiNE" . \
     | xargs sed -i 's/AFFiNE/Brand/g' || true
 
-# Install dependencies using Yarn
-RUN yarn install
+# Install dependencies
+RUN yarn install --immutable
 
-# Build the project
-RUN yarn build
+# Build using AFFiNE CLI
+RUN yarn affine build --deps
 
 # Start the app (adjust if AFFiNE has a different start script)
 CMD ["yarn", "start"]
